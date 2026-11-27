@@ -1,0 +1,15 @@
+# Virtuální prostředí
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Citlivé proměnné a nastavení IDE
+.env
+.vscode/
+.idea/
+.DS_Store
