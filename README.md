@@ -1,6 +1,6 @@
-Pro správný běh programu je nutné mít nainstalovaný Python spolu s modulem colorama. 
-Veškeré zbylé funkce jsou obsažené v základní knihovně Pythonu. 
-Ve složce s hrou (Exploding Atoms) se nachází 6 modulů napsaných v Pythonu (+3 testovací moduly), main je obsažen v modulu EA.py. 
-Pro správné spuštění programu je tedy potřeba spustit modul EA.py v terminálu Vašeho počítače. 
-Aby hra správně fungovala, je ovšem nejdříve nutné změnit aktuální adresář terminálu až na složku ExplodingAtoms. 
-Ve Windows se adresář mění příkazem „dir path“, pro Mac a Linux je to „cd path“, kde path je cesta ke složce ExplodingAtoms. 
+Important
+
+The game runs via terminal, you only need to have python and the module colorama downloaded. For this game to work, install all files and the set your current directory to the file Exploding Atoms.
+This is an end-of-year programming project. The goal was to create a working tic-tac-toe-type game. As of now, the game is working and there is a variety of options to choose: singleplayer and multiplayer, the size of the "board", and the color of each player. Enjoy the game :)
+The singleplayer mode means playing against the game, which uses minimax algorithm to choose the optimal move and is very hard to beat.
+You can learn more in the documentation, which is only in Czech, though.
