@@ -8,6 +8,7 @@ Programování 2 (NMIN112)
 
 import os
 from colorama import Fore, Style
+from pathlib import Path
 from EA_funkce_menu import play_multiplayer, play_singleplayer, ukaz_pravidla, vyber_velikost, vyber_barvu
 
 
@@ -66,4 +67,5 @@ def main_menu():
 
 
 if __name__ == "__main__":
+    os.chdir(Path(__file__).resolve().parent)
     main_menu()
